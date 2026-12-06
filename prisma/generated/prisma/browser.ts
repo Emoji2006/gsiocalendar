@@ -17,18 +17,4 @@ import * as Prisma from './internal/prismaNamespaceBrowser'
 export { Prisma }
 export * as $Enums from './enums'
 export * from './enums';
-/**
- * Model User
- * 
- */
-export type User = Prisma.UserModel
-/**
- * Model EventType
- * 
- */
-export type EventType = Prisma.EventTypeModel
-/**
- * Model Event
- * 
- */
-export type Event = Prisma.EventModel
+
